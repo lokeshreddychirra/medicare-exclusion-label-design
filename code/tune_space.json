@@ -1,0 +1,40 @@
+{
+  "written": "2026-11-18T14:02:00-05:00",
+  "purpose": "Equal tuning budget (protocol amendment 12b): 6 configurations per family, configuration 0 = the v2 default, 5 drawn at random. Written before any search was run.",
+  "rng_seed": 2026,
+  "n_trials": 6,
+  "design": "B",
+  "fit_seed": 0,
+  "selection": "validation AUROC. Deep models: all validation positives plus a fixed random subsample of 200,000 validation negatives (np.random.default_rng(777)), LayerNorm, validation every quarter epoch. LightGBM: full validation set. Test data are never scored.",
+  "fixed": "batch size, balanced sampler, epoch cap, patience, training negative subsample sizes, embedding sizes and n_heads are the v2 values and are not searched.",
+  "lightgbm": {
+    "learning_rate": [0.02, 0.05, 0.1],
+    "num_leaves": [15, 31, 63, 127],
+    "min_child_samples": [20, 50, 200, 1000],
+    "feature_fraction": [0.5, 0.7, 0.9],
+    "lambda_l2": [0.0, 1.0, 10.0],
+    "min_boost_round": [50, 100, 200]
+  },
+  "mlp": {
+    "hidden": [[256, 128, 64], [512, 256], [128, 64]],
+    "dropout": [0.1, 0.2, 0.4],
+    "lr": [0.0003, 0.001, 0.003],
+    "weight_decay": [0.0, 0.0001, 0.001]
+  },
+  "resnet": {
+    "width": [64, 128, 256],
+    "blocks": [2, 3, 4],
+    "dropout": [0.1, 0.2, 0.4],
+    "lr": [0.0003, 0.001, 0.003],
+    "weight_decay": [0.0, 0.0001, 0.001]
+  },
+  "ft": {
+    "d_token": [32, 64],
+    "n_layers": [1, 2],
+    "dropout": [0.0, 0.1, 0.2],
+    "lr": [0.0001, 0.0003, 0.001],
+    "weight_decay": [0.00001, 0.0001]
+  },
+  "derived": {"ft": {"d_ff": "2 * d_token"}},
+  "notes": "ft dropout is the dropout inside every transformer encoder layer (attention and feed-forward). The v2 FT learning rate (0.0005) is not on the grid; configuration 0 keeps it."
+}

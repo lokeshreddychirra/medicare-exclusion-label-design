@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the archived code."
+title: "Label Design Decides What Medicare Fraud Models Appear to Detect: A Time-Correct Benchmark for Part D Prescribers (code)"
+authors:
+  - family-names: "Chirra"
+    given-names: "Lokesh Reddy"
+    orcid: "https://orcid.org/0009-0000-7633-761X"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/lokeshreddychirra/medicare-exclusion-label-design"
+keywords:
+  - Medicare
+  - fraud detection
+  - label leakage
+  - temporal validation
+  - tabular deep learning

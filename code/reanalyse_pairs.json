@@ -1,0 +1,13 @@
+{
+  "metrics": ["auprc", "auroc", "lift", "p@100", "p@500", "p@1000", "r@100", "r@500", "r@1000"],
+  "reference_model": "lightgbm",
+  "model_vs_reference": {"designs": ["A", "B", "Btraj"], "sign": "reference_minus_model"},
+  "design_contrasts": [["A", "B"], ["Btraj", "B"]],
+  "cross_root": {"enabled": true, "sign": "first_root_minus_second_root"},
+  "confirmatory": {
+    "models": ["logreg", "lightgbm", "mlp", "resnet", "ft", "nnpu"],
+    "design_contrasts": [["A", "B"]],
+    "model_vs_reference_designs": ["B"],
+    "holm_within": "family_and_metric"
+  }
+}

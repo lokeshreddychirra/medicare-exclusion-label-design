@@ -1,0 +1,74 @@
+{
+  "_note": "Parameters of the added designs (literature-verified values; see lit_facts.md).",
+  "_placeholders": [],
+  "leie_snapshot": "2026-11-17",
+  "afau": {
+    "years": [
+      2019,
+      2020,
+      2021,
+      2022
+    ],
+    "types": [
+      "1128a1",
+      "1128a2",
+      "1128a3",
+      "1128b4",
+      "1128b7",
+      "1128c3gi",
+      "1128c3gii"
+    ],
+    "label_rule": "before_exclusion_end",
+    "include_exclusion_year": true,
+    "drop_prior_excluded": false,
+    "drop_other_types": false,
+    "split": "random",
+    "min_period_years": {
+      "1128a1": 5,
+      "1128a2": 5,
+      "1128a3": 5,
+      "1128c3gi": 10,
+      "1128c3gii": null,
+      "1128b4": 0,
+      "1128b7": 0
+    },
+    "_note": "label_rule before_exclusion_end: positive if data year < rounded end of the exclusion period (start + minimum period, or reinstatement/waiver date if earlier; month after June rounds up). Minimum period 0 for 1128b4 and 1128b7 is an assumption. Older rules before_exclusion and ever remain available."
+  },
+  "rel": {
+    "release_dates": {
+      "2018": "2021-07-01",
+      "2019": "2021-07-01",
+      "2020": "2022-07-01",
+      "2021": "2023-07-01",
+      "2022": "2024-07-01"
+    },
+    "window_months": 24,
+    "release_dates_note": "Exact release dates are not published; approximated as 1 July of the release year in the CMS file names (DY2018 and DY2019 = RY21, DY2020 = RY22, DY2021 = RY23, DY2022 = RY24). Part B uses the same dates."
+  },
+  "nosens": {
+    "drop_column_patterns": [
+      "race",
+      "ethnic"
+    ]
+  },
+  "models_by_design": {
+    "Afau": [
+      "lightgbm"
+    ],
+    "Agrp": [
+      "lightgbm"
+    ],
+    "Brel": [
+      "lightgbm"
+    ],
+    "Btrajrel": [
+      "lightgbm"
+    ],
+    "Bnosens": [
+      "lightgbm"
+    ],
+    "Btrajnosens": [
+      "lightgbm"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+data/*
+!data/README.md
+results*/
+partb_run/
+scratch/
+manuscript/
+figures/
+*.npz
+*.parquet
+*.csv
+*.part
+*.log
+logs/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/

@@ -1,0 +1,4 @@
+{
+  "_note": "alt_fraud is the FAU-style fraud set (Florida Atlantic University papers): 1128(a)(1), (a)(2), (a)(3), (b)(4), (b)(7), (c)(3)(G)(i), (c)(3)(G)(ii). Matched case-insensitively against LEIE EXCLTYPE.",
+  "alt_fraud": ["1128a1", "1128a2", "1128a3", "1128b4", "1128b7", "1128c3Gi", "1128c3Gii"]
+}
