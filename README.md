@@ -2,7 +2,7 @@
 
 This repository holds the code for the paper:
 
-> Lokesh Reddy Chirra. *Label Design Decides What Medicare Fraud Models Appear to Detect: A Time-Correct Benchmark for Part D Prescribers.* Manuscript in preparation, 2026.
+> Lokesh Reddy Chirra, Srikanth Reddy Maddika. *Label Design Decides What Medicare Fraud Models Appear to Detect: A Time-Correct Benchmark for Part D Prescribers.* Manuscript in preparation, 2026.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24989631.svg)](https://doi.org/10.5281/zenodo.24989631)
 
@@ -121,7 +121,7 @@ The data are public and de-identified at the patient level. Prescriber files are
 
 ## Citation
 
-If you use this code, please cite the paper and the archived code: Chirra LR. medicare-exclusion-label-design (software). Zenodo. https://doi.org/10.5281/zenodo.24989631 (all versions; version 1.0.0 is https://doi.org/10.5281/zenodo.24989632). See [CITATION.cff](CITATION.cff).
+If you use this code, please cite the paper and the archived code: Chirra LR, Maddika SR. medicare-exclusion-label-design (software). Zenodo. https://doi.org/10.5281/zenodo.24989631 (all versions; version 1.0.0 is https://doi.org/10.5281/zenodo.24989632). See [CITATION.cff](CITATION.cff).
 
 ## License
 
