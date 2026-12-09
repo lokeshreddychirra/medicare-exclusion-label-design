@@ -1,0 +1,20 @@
+{
+  "title": "Label design and Medicare fraud models: a time-correct benchmark for Part D prescribers (code)",
+  "upload_type": "software",
+  "description": "<p>Code for a study that links public Medicare Part D prescriber files (2018-2022) with the federal exclusion list (OIG LEIE) and asks how well models flag prescribers who are excluded later. It compares a copy of the label and split rules used in earlier studies with time-correct designs that use only information available before the outcome, trains logistic regression, LightGBM, three deep tabular models and a positive-unlabelled variant under an equal tuning budget, and repeats the main analyses on Medicare Part B data. The archive accompanies the manuscript \"Label Design Decides What Medicare Fraud Models Appear to Detect: A Time-Correct Benchmark for Part D Prescribers\" (in preparation). The public CMS and OIG files are not redistributed; the README explains how to download them.</p>",
+  "creators": [
+    {
+      "name": "Chirra, Lokesh Reddy",
+      "orcid": "0009-0000-7633-761X"
+    }
+  ],
+  "keywords": [
+    "Medicare",
+    "fraud detection",
+    "label leakage",
+    "temporal validation",
+    "tabular deep learning"
+  ],
+  "license": "mit",
+  "access_right": "open"
+}
