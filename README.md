@@ -4,6 +4,8 @@ This repository holds the code for the paper:
 
 > Lokesh Reddy Chirra. *Label Design Decides What Medicare Fraud Models Appear to Detect: A Time-Correct Benchmark for Part D Prescribers.* Manuscript in preparation, 2026.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24989631.svg)](https://doi.org/10.5281/zenodo.24989631)
+
 The study links public Medicare Part D prescriber files (2018-2022) with the federal exclusion list (OIG LEIE) and asks how well models flag prescribers who are excluded *later*. It compares a faithful copy of the label and split rules used in earlier studies with time-correct designs that use only information available before the outcome. It trains logistic regression, LightGBM, three deep tabular models and a positive-unlabelled variant under an equal tuning budget. It repeats the main analyses on Medicare Part B data. All numbers in the paper are produced by the scripts here from the public files.
 
 The study plan, written before any model was trained, and every later change with its date are in [docs/protocol.md](docs/protocol.md).
@@ -119,7 +121,7 @@ The data are public and de-identified at the patient level. Prescriber files are
 
 ## Citation
 
-If you use this code, please cite the paper and the archived code. See [CITATION.cff](CITATION.cff).
+If you use this code, please cite the paper and the archived code: Chirra LR. medicare-exclusion-label-design (software). Zenodo. https://doi.org/10.5281/zenodo.24989631 (all versions; version 1.0.0 is https://doi.org/10.5281/zenodo.24989632). See [CITATION.cff](CITATION.cff).
 
 ## License
 
